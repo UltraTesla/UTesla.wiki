@@ -1,1 +1,0 @@
-UTesla es un proyecto de código abierto para crear redes distribuidas de servicios, fácil, rápido y seguro, usando el poder de computo de múltiples ordenadores en una única interfaz. La [introducción](https://github.com/UltraTesla/UTesla/wiki/Introducci%C3%B3n) explica mucho más.
