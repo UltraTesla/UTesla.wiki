@@ -9,6 +9,6 @@ Ultra Tesla está dedicado al usuario, lo que quiere decir que éste es el que l
 * [Servicios y Sub servicios]()
 * [Módulos]()
 * [Instalación]()
-* [Contribuytendo]()
+* [Contribuyendo]()
 
 ~ DtxdF
