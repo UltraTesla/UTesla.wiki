@@ -410,3 +410,7 @@ Imprimiría:
 
 * Las anotaciones en UTesla son usadas en las acciones y el método \_\_init\_\_
 * Cuando no se usan el núcleo esperaría a que fuera cualquier tipo de dato
+
+## Prioridad de métodos especiales
+
+### TODO
