@@ -10,3 +10,4 @@ Esta es la Wiki del proyecto Ultra Tesla, ¡todo el mundo es bienvenido de agreg
 * [Cómo crear un cliente](https://github.com/UltraTesla/UTesla/wiki/C%C3%B3mo-crear-un-cliente)
 * [Tipos de servicios](https://github.com/UltraTesla/UTesla/wiki/Tipos-de-servicios)
 * [¿Qué es ProtoTesla?](https://github.com/UltraTesla/UTesla/wiki/%C2%BFQu%C3%A9-es-ProtoTesla%3F)
+* [El controlador](https://github.com/UltraTesla/UTesla/wiki/El-controlador)
