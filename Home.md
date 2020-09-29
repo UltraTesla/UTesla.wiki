@@ -1,1 +1,6 @@
-Welcome to the UTesla wiki!
+Esta es la Wiki del proyecto Ultra Tesla, ¡todo el mundo es bienvenido de agregar información!
+
+## Información interesante:
+
+* [Instalación](https://github.com/UltraTesla/UTesla/wiki/Instalaci%C3%B3n)
+* [Introducción](https://github.com/UltraTesla/UTesla/wiki/Introducci%C3%B3n)
