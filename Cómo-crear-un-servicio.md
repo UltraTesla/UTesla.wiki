@@ -413,4 +413,10 @@ Imprimiría:
 
 ## Prioridad de métodos especiales
 
-### TODO
+Hay que tener en cuenta no solo el funcionamiento de los métodos especiales, también hay saber la prioridad de cada uno de ellos.
+
+* **\_\_init\_\_**: Este método de Python como se mencionó anteriormente inicializa y define las variables a utilizar por el resto del servicio, por lo que es el prmero en ser ejecutado.
+* **NO_TOKEN_REQUIRED**: Propiedad que indica qué acciones no requieren un token de acceso.
+* **IS_ALLOW**: Propiedad que indica si un servicio está o no habilitado.
+* **SUPPORTED_METHODS**: Propiedad que indica qué acciones están habilitadas.
+* **INITIALIZER**: Método que indica si se puede o no continuar.
