@@ -9,7 +9,7 @@ Algunos servicios se comportarán de manera diferente cuando un usuario es un in
 
 ## ¿Con qué fin?
 
-![](https://github.com/UltraTesla/UTesla/raw/unstable/screenshots/guest_user.png)
+![](https://github.com/UltraTesla/UTesla/raw/master/screenshots/guest_user.png)
 
 **¡Un negocio!** o tal vez simplemente separar roles o lo que sea que desee el usuario, pero para una mejor explicación usemos el gráfico.
 
