@@ -270,7 +270,7 @@ Como se puede observar, es exactamente igual, no hay absolutamente ningún cambi
 
 El esquema quedaría de la siguiente forma:
 
-![](https://github.com/UltraTesla/UTesla/raw/unstable/screenshots/example.png)
+![](https://github.com/UltraTesla/UTesla/raw/master/screenshots/example.png)
 
 Como se puede observar, el servicio se encuentra en la otra red, pero si un usuario quisiera conectarse al servidor local y usar ese servicio obtendría:
 
